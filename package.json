@@ -1,0 +1,42 @@
+{
+  "name": "social-media",
+  "version": "1.0.0",
+  "main": "dist/main.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node --env-file=.env dist/index.js",
+    "start:dev": "concurrently --raw \"tsc --watch\" \"node --watch --watch-preserve-output --env-file=.env dist/index.js\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/mongoose": "^5.11.97",
+    "@types/multer": "^2.2.0",
+    "@types/node": "^26.1.1",
+    "@types/nodemailer": "^8.0.1",
+    "concurrently": "^10.0.3"
+  },
+  "description": "",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1097.0",
+    "@aws-sdk/lib-storage": "^3.1097.0",
+    "@aws-sdk/s3-request-presigner": "^3.1097.0",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "firebase-admin": "^14.2.0",
+    "graphql": "^16.14.2",
+    "graphql-http": "^1.22.4",
+    "mongoose": "^9.7.4",
+    "multer": "^2.2.0",
+    "multer-s3": "^3.0.1",
+    "nodemailer": "^9.0.3",
+    "redis": "^6.1.0",
+    "socket.io": "^4.8.3",
+    "zod": "^4.4.3"
+  }
+}

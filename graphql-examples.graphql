@@ -1,0 +1,76 @@
+# ==========================================
+# GRAPHQL POSTMAN EXAMPLES (MODULAR SETUP)
+# ==========================================
+# Endpoint: POST http://localhost:3000/graphql
+# Body Type: GraphQL
+# ==========================================
+
+# 1. Fetch a specific user by MongoDB ID (replace with a real ID from your DB)
+query GetUser {
+  user(id: "6a6488d0e212ff12a4c5ecc8") {
+    id
+    userName
+    email
+    phoneNumber
+    profilePic
+    role
+  }
+}
+
+# 2. Fetch all users from MongoDB
+query GetAllUsers {
+  users {
+    id
+    userName
+    email
+    role
+  }
+}
+
+# 3. Fetch a specific post by MongoDB ID
+query GetPost {
+  post(id: "YOUR_POST_ID_HERE") {
+    id
+    content
+    reactionsCount
+    commentsCount
+    userId
+  }
+}
+
+# 4. Fetch all posts
+query GetAllPosts {
+  posts {
+    id
+    content
+    userId
+    reactionsCount
+  }
+}
+
+# 5. Create a new user (Mutation)
+mutation CreateUser {
+  createUser(
+    userName: "Ahmed Naji",
+    email: "ahmed.naji@example.com",
+    phoneNumber: "01000000000",
+    password: "securepassword123"
+  ) {
+    id
+    userName
+    email
+  }
+}
+
+# 6. Create a new post (Mutation)
+mutation CreatePost {
+  createPost(
+    content: "This is my very first GraphQL Post!",
+    userId: "6a6488d0e212ff12a4c5ecc8" # Replace with a real User ID from your DB!
+  ) {
+    id
+    content
+    reactionsCount
+    commentsCount
+  }
+}
