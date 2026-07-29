@@ -56,7 +56,7 @@ router.get(
   "/:id/detail",
   async (req: Request, res: Response, next: NextFunction) => {
     try {
-      const comment = await commentService.getComment((req.params.id as string));
+      const comment = await commentService.getComment(req.params.id);
       res.status(200).json({ data: comment, success: true });
     } catch (err) {
       next(err);
